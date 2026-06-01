@@ -1,0 +1,111 @@
+<svg width="900" height="200" viewBox="0 0 900 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#1a2332"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="6" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="200" fill="url(#bgGrad)" rx="12"/>
+
+  <!-- Subtle grid lines -->
+  <line x1="0" y1="50" x2="900" y2="50" stroke="#ffffff08" stroke-width="1"/>
+  <line x1="0" y1="100" x2="900" y2="100" stroke="#ffffff05" stroke-width="1"/>
+  <line x1="0" y1="150" x2="900" y2="150" stroke="#ffffff08" stroke-width="1"/>
+  <line x1="150" y1="0" x2="150" y2="200" stroke="#ffffff05" stroke-width="1"/>
+  <line x1="750" y1="0" x2="750" y2="200" stroke="#ffffff05" stroke-width="1"/>
+
+  <!-- Decorative node circles — left cluster -->
+  <circle cx="60" cy="60" r="5" fill="#3b82f6" opacity="0.7" filter="url(#glow)"/>
+  <circle cx="95" cy="40" r="3" fill="#06b6d4" opacity="0.6" filter="url(#glow)"/>
+  <circle cx="40" cy="130" r="4" fill="#3b82f6" opacity="0.5"/>
+  <circle cx="80" cy="155" r="6" fill="#06b6d4" opacity="0.4" filter="url(#glow)"/>
+  <circle cx="115" cy="120" r="3" fill="#3b82f6" opacity="0.5"/>
+
+  <!-- Connecting lines — left -->
+  <line x1="60" y1="60" x2="95" y2="40" stroke="#3b82f6" stroke-width="1" opacity="0.4"/>
+  <line x1="60" y1="60" x2="40" y2="130" stroke="#3b82f6" stroke-width="1" opacity="0.3"/>
+  <line x1="40" y1="130" x2="80" y2="155" stroke="#06b6d4" stroke-width="1" opacity="0.4"/>
+  <line x1="80" y1="155" x2="115" y2="120" stroke="#06b6d4" stroke-width="1" opacity="0.3"/>
+  <line x1="115" y1="120" x2="95" y2="40" stroke="#3b82f6" stroke-width="0.8" opacity="0.25"/>
+
+  <!-- Decorative node circles — right cluster -->
+  <circle cx="840" cy="55" r="5" fill="#06b6d4" opacity="0.7" filter="url(#glow)"/>
+  <circle cx="810" cy="80" r="3" fill="#3b82f6" opacity="0.6" filter="url(#glow)"/>
+  <circle cx="860" cy="140" r="4" fill="#3b82f6" opacity="0.5"/>
+  <circle cx="820" cy="160" r="6" fill="#06b6d4" opacity="0.4" filter="url(#glow)"/>
+  <circle cx="785" cy="110" r="3" fill="#3b82f6" opacity="0.5"/>
+
+  <!-- Connecting lines — right -->
+  <line x1="840" y1="55" x2="810" y2="80" stroke="#06b6d4" stroke-width="1" opacity="0.4"/>
+  <line x1="840" y1="55" x2="860" y2="140" stroke="#3b82f6" stroke-width="1" opacity="0.3"/>
+  <line x1="860" y1="140" x2="820" y2="160" stroke="#06b6d4" stroke-width="1" opacity="0.4"/>
+  <line x1="820" y1="160" x2="785" y2="110" stroke="#3b82f6" stroke-width="1" opacity="0.3"/>
+  <line x1="785" y1="110" x2="810" y2="80" stroke="#06b6d4" stroke-width="0.8" opacity="0.25"/>
+
+  <!-- Accent gradient bar at top -->
+  <rect x="0" y="0" width="900" height="3" fill="url(#accentGrad)" rx="2" opacity="0.85"/>
+
+  <!-- Accent gradient bar at bottom -->
+  <rect x="0" y="197" width="900" height="3" fill="url(#accentGrad)" rx="2" opacity="0.5"/>
+
+  <!-- Budget meter decoration — horizontal bar -->
+  <rect x="320" y="148" width="260" height="6" rx="3" fill="#1e2d3d" opacity="0.9"/>
+  <rect x="320" y="148" width="195" height="6" rx="3" fill="url(#accentGrad)" opacity="0.7"/>
+  <!-- meter dots -->
+  <circle cx="320" cy="151" r="4" fill="#3b82f6" opacity="0.8"/>
+  <circle cx="515" cy="151" r="4" fill="#06b6d4" opacity="0.8" filter="url(#glow)"/>
+  <circle cx="580" cy="151" r="3" fill="#ffffff" opacity="0.2"/>
+
+  <!-- Title text -->
+  <text
+    x="450"
+    y="95"
+    font-family="'SF Mono', 'Fira Code', 'Cascadia Code', monospace"
+    font-size="46"
+    font-weight="700"
+    text-anchor="middle"
+    fill="url(#textGrad)"
+    filter="url(#softGlow)"
+    letter-spacing="-1"
+  >context-budget</text>
+
+  <!-- Subtitle text -->
+  <text
+    x="450"
+    y="128"
+    font-family="'SF Pro Display', 'Segoe UI', system-ui, sans-serif"
+    font-size="15"
+    font-weight="400"
+    text-anchor="middle"
+    fill="#8b9dc3"
+    letter-spacing="0.5"
+  >Automatic Context Window Management for Claude &amp; OpenAI</text>
+
+  <!-- Small decorative token label -->
+  <text x="323" y="142" font-family="monospace" font-size="9" fill="#3b82f6" opacity="0.6">0</text>
+  <text x="565" y="142" font-family="monospace" font-size="9" fill="#06b6d4" opacity="0.6">max_tokens</text>
+</svg>
